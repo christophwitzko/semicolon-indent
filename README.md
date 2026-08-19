@@ -1,3 +1,5 @@
+
+
 # semicolon-indent
 
 This is what semicolon indented code looks like:
@@ -21,6 +23,8 @@ module.exports = function (data, force) {
 ## CLI usage
 
     $ semicolon-indent index.js > index2.js
+
+    $ semicolon-indent --force index.js > index2.js
 
 **use stdin**
 
